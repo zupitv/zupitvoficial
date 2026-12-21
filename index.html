@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b13"><meta name="description" content="ZUPI TV — filmes clássicos e animações abertas para assistir gratuitamente.">
+<title>ZUPI TV</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="ZUPI TV início"><span class="brand-mark">Z</span><span>ZUPI <b>TV</b></span></a>
+  <nav id="nav"><button class="nav-link active" data-category="Todos">Início</button><button class="nav-link" data-category="Filmes">Filmes</button><button class="nav-link" data-category="Séries">Séries e episódios</button><button class="nav-link" data-category="Desenhos">Desenhos</button><button class="nav-link" data-category="Documentários">Documentários</button><button class="nav-link" data-category="Favoritos">Minha lista</button></nav>
+  <label class="search"><span>⌕</span><input id="search" placeholder="Buscar título..." aria-label="Buscar título"></label>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><span class="eyebrow">SEU CINEMA • GRATUITO</span><h1>Entretenimento<br><em>sem limites.</em></h1>
+  <p>Explore clássicos de domínio público e produções independentes com licença aberta. Escolha um título e aperte play.</p>
+  <button class="primary" id="heroPlay">▶ Assistir destaque</button></div>
+  <div class="hero-art"><div class="orb"></div><div class="hero-logo">ZUPI<span>TV</span></div><div class="hero-sub">PLAY • DISCOVER • ENJOY</div></div>
+</section>
+<section class="quick" id="quick">
+  <button class="quick-chip selected" data-category="Todos">✦ Tudo</button><button class="quick-chip" data-category="Filmes">🎬 Filmes</button><button class="quick-chip" data-category="Séries">📺 Séries e episódios</button><button class="quick-chip" data-category="Desenhos">🐰 Desenhos</button><button class="quick-chip" data-category="Documentários">🌎 Documentários</button><button class="quick-chip" data-category="Favoritos">♡ Favoritos</button>
+</section>
+<section class="catalog">
+ <div class="section-head"><div><span class="eyebrow">CATÁLOGO ZUPI</span><h2 id="sectionTitle">Destaques para assistir</h2></div><span id="count" class="count"></span></div>
+ <div id="grid" class="grid"></div>
+ <div id="empty" class="empty" hidden>Nenhum título encontrado. Tente outra busca.</div>
+</section>
+<section class="notice"><b>ℹ️ Sobre o catálogo</b><p>O ZUPI TV reúne obras identificadas como domínio público ou disponibilizadas pelos próprios criadores sob licença aberta. A disponibilidade dos vídeos depende dos serviços de origem (Internet Archive e YouTube). Esta versão não inclui canais pagos, IPTV de terceiros nem conteúdo comercial sem autorização.</p></section>
+</main>
+<footer><span class="brand small"><span class="brand-mark">Z</span><span>ZUPI <b>TV</b></span></span><span>Uma experiência de entretenimento independente.</span></footer>
+<div class="modal" id="modal" aria-hidden="true"><div class="modal-backdrop" id="closeBackdrop"></div><div class="player-box"><button class="close" id="close" aria-label="Fechar">×</button><div class="player" id="player"></div><div class="player-info"><div><span class="eyebrow" id="playerCategory"></span><h2 id="playerTitle"></h2><p id="playerDesc"></p></div><button id="favInPlayer" class="fav-player">♡ Minha lista</button></div><small class="source-note">Reprodução fornecida pelo serviço de origem. Se não carregar, use “Abrir fonte”. <a id="sourceLink" target="_blank" rel="noopener">Abrir fonte ↗</a></small></div></div>
+<script src="app.js"></script>
+</body></html>
